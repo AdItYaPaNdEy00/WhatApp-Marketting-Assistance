@@ -346,3 +346,15 @@ def index():
 
 if __name__ == '__main__':
     app.run(debug=True)
+# This project is designed to automate and manage WhatsApp marketing campaigns.
+# It uses Python scripts to handle WhatsApp messages by connecting with WhatsApp's web interface or APIs.
+# The main idea is: you can prepare customer contact lists, write promotional or informative messages,
+# and then automatically send them in bulk instead of typing each one manually.
+# Inside the repository, different files handle different tasks:
+# - Some files take care of connecting to WhatsApp Web and logging in securely.
+# - Some files process and clean the data, like contact numbers and message formats.
+# - Other files handle the scheduling and automation of sending messages at the right time.
+# - There are also helper scripts that manage workflows (for example, reading messages from a file
+#   and sending them in a loop, or handling any errors if a number is invalid).
+# Overall, this project combines Python automation + WhatsApp Web + data handling 
+# to create a workflow that makes WhatsApp marketing faster, consistent, and efficient.

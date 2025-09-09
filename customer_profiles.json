@@ -1,0 +1,60 @@
+{
+  "user123": {
+    "phone_number": null,
+    "first_interaction": "2025-09-08T00:31:39.762996",
+    "total_messages": 2,
+    "sentiment_history": [
+      {
+        "sentiment": "neutral",
+        "polarity": 0.0,
+        "timestamp": "2025-09-08T00:31:39.762996"
+      },
+      {
+        "sentiment": "positive",
+        "polarity": 0.69,
+        "timestamp": "2025-09-08T00:31:39.764410"
+      }
+    ],
+    "customer_stage": "new",
+    "total_purchases": 0,
+    "preferred_products": [],
+    "last_interaction": "2025-09-08T00:31:39.764410"
+  },
+  "user456": {
+    "phone_number": null,
+    "first_interaction": "2025-09-08T00:31:39.766418",
+    "total_messages": 2,
+    "sentiment_history": [
+      {
+        "sentiment": "negative",
+        "polarity": -0.99,
+        "timestamp": "2025-09-08T00:31:39.766418"
+      },
+      {
+        "sentiment": "positive",
+        "polarity": 0.27,
+        "timestamp": "2025-09-08T00:31:39.768417"
+      }
+    ],
+    "customer_stage": "at_risk",
+    "total_purchases": 0,
+    "preferred_products": [],
+    "last_interaction": "2025-09-08T00:31:39.768417"
+  },
+  "user789": {
+    "phone_number": null,
+    "first_interaction": "2025-09-08T00:31:39.769416",
+    "total_messages": 1,
+    "sentiment_history": [
+      {
+        "sentiment": "neutral",
+        "polarity": 0.0,
+        "timestamp": "2025-09-08T00:31:39.769416"
+      }
+    ],
+    "customer_stage": "new",
+    "total_purchases": 0,
+    "preferred_products": [],
+    "last_interaction": "2025-09-08T00:31:39.769416"
+  }
+}

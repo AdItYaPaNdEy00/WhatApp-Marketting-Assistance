@@ -9,3 +9,6 @@ langchain==0.0.335
 langgraph==0.0.15
 asgiref==3.7.2
 huggingface_hub
+# requirements.txt mein add kar
+textblob==0.17.1
+pandas==2.0.3

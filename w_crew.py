@@ -95,3 +95,21 @@ workflow.set_entry_point("process_message")
 whatsapp_crew = workflow.compile()
 
 print("w_crew.py fully loaded")
+
+"""
+This script defines a conversational workflow using LangGraph and HuggingFace models.
+- It loads API keys from environment variables and sets up a HuggingFace InferenceClient
+  (using the Mistral model, with fallbacks like Flan-T5 and BART).
+- The workflow is represented as a graph of "nodes" where each node is a function 
+  that processes part of the user’s input.
+- First, `process_message` extracts the key meaning from the user’s message.
+- Next, `get_wiki_info` tries to fetch background information (like a short bio) 
+  if the processed message contains a famous name.
+- Finally, `format_response` generates a friendly, context-aware reply that combines 
+  the processed message and wiki info.
+- The graph is built step by step: process_message → get_wiki_info → format_response → END.
+- At the end, the graph is compiled into `whatsapp_crew`, which can be run like a pipeline 
+  for handling WhatsApp or chatbot messages.
+In short, this file is setting up an intelligent workflow to take raw input text, 
+analyze it, enrich it with extra info if needed, and then return a polished response.
+"""
